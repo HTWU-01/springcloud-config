@@ -1,0 +1,7 @@
+spring:
+  profiles: test
+
+info:
+  name: test-config
+  version: 1.0
+  age: 26
